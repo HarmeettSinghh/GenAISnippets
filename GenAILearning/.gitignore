@@ -1,0 +1,27 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Secrets & Config ###
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+.env
+
+### AI Generated Output ###
+generated-website/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### VS Code ###
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
